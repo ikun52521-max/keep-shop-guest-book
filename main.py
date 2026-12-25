@@ -15,7 +15,11 @@ So far: 26 out of 100. Nora comes back tomorrow."""
 # from Dolores and flags instead of guesses. Nora wrote it in
 # her blue book with the time. Days two and three follow.
 def entry_text() -> str:
-    """Return the guest book, checked against the 1000-char gate."""
+    """Return the guest-book page after the size check.
+
+    The allowed window is 1 to 1000 characters of UTF-8; main()
+    then writes the result to /output/entry.txt.
+    """
     assert ENTRY.strip(), "entry must not be blank"
     assert 1 <= len(ENTRY) <= 1000, len(ENTRY)
     return ENTRY + "\n"
