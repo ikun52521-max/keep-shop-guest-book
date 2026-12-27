@@ -48,6 +48,13 @@ The end: 81 out of 100, and Nora comes in again."""
 # of 81 out of 100, and Nora comes in again. The guest book
 # above is the shop's record of the stay, kept word for word
 # as the counter wrote it, ellipses and all.
+#
+# A last note for whoever keeps this counter next: the blue
+# book is not a formality. It is where a customer's memory
+# and the shop's promise meet, and reading it back together
+# settled the one dispute of the stay in a single exchange.
+# Keep the file plain, keep the flags apart, and let the
+# person at the counter hear the correction before the cost.
 
 
 def output_path() -> str:
